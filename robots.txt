@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://chatdollar.site/sitemap.xml
