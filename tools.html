@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatDollar Marketing Link Generator · Free ChatDollar Tool</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0E7C7B" />
+    <meta name="description" content="Create your personalized ChatDollar marketing link in seconds." />
+    <meta property="og:title" content="ChatDollar Marketing Link Generator" />
+    <meta property="og:description" content="Create your personalized marketing link in seconds." />
+    <meta property="og:image" content="https://chatdollar.site/assets/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://chatdollar.site/tools" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ChatDollar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ChatDollar Marketing Link Generator" />
+    <meta name="twitter:description" content="Create your personalized marketing link in seconds." />
+    <meta name="twitter:image" content="https://chatdollar.site/assets/og-image.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <script>
+      try {
+        var t = localStorage.getItem("ChatDollar-theme");
+        if (t !== "dark") {
+          document.documentElement.classList.add("light-mode");
+        }
+      } catch (e) {}
+    </script>
+        <link rel="stylesheet" href="/tools.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg-gradient" aria-hidden="true"></div>
+    <div class="orb a" aria-hidden="true"></div>
+    <div class="orb b" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="wrap header-bar">
+        <a href="/" class="logo" aria-label="ChatDollar home">
+          <img src="/assets/chatdollar-logo-96.webp" alt="ChatDollar logo" width="40" height="40" style="border-radius:10px" /><span style="font-weight:800;margin-left:8px;color:inherit;font-size:18px">ChatDollar<span style="color:#34d399">.Site</span></span>
+        </a>
+        <div class="header-tools">
+          <a class="back-link" href="/"><i class="fas fa-arrow-left"></i> Website</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode"><i class="fas fa-moon"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="tools-main">
+      <div class="wrap">
+        <section class="tools-card" aria-labelledby="toolTitle">
+          <p class="eyebrow"><i class="fas fa-link"></i> Free ChatDollar Tool</p>
+          <h1 id="toolTitle">ChatDollar Marketing Link Generator</h1>
+          <p class="tagline">Create your personalized marketing link in seconds.</p>
+          <p class="lead">Enter your ChatDollar referral username to get your personal marketing link. Anyone who registers through it is credited to you.</p>
+
+          <label class="field-label" for="refInput">Your referral username</label>
+          <div class="field-wrap">
+            <i class="fas fa-user" aria-hidden="true"></i>
+            <input class="field" id="refInput" type="text" inputmode="text" autocomplete="off" autocapitalize="none"
+                   autocorrect="off" spellcheck="false" maxlength="40" placeholder="e.g. sydney" aria-describedby="refHint" />
+          </div>
+          <p class="field-hint" id="refHint" role="status" aria-live="polite"></p>
+
+          <label class="field-label" for="waInput">Your WhatsApp number <span class="optional">(optional)</span></label>
+          <div class="phone-row">
+            <select class="field select" id="ccSelect" aria-label="Country code"></select>
+            <div class="field-wrap">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              <input class="field" id="waInput" type="tel" inputmode="tel" autocomplete="tel-national" autocorrect="off"
+                     spellcheck="false" maxlength="22" placeholder="e.g. 0712 345 678" aria-describedby="waHint" />
+            </div>
+          </div>
+          <p class="field-hint" id="waHint" role="status" aria-live="polite"></p>
+
+          <div class="result">
+            <p class="result-label">Your marketing link</p>
+            <div class="link-box is-empty" id="linkBox" aria-live="polite">Enter your username above to generate your link</div>
+            <div class="actions">
+              <button class="btn btn-solid" id="copyBtn" type="button" disabled><i class="fas fa-copy"></i> Copy Link</button>
+              <a class="btn btn-wa is-disabled" id="waBtn" aria-disabled="true"><i class="fab fa-whatsapp"></i> Share on WhatsApp</a>
+            </div>
+            <div class="alt-link" id="altLink" hidden>
+              <p class="result-label">Link without your number</p>
+              <div class="alt-row">
+                <div class="link-box alt-box" id="altBox"></div>
+                <button class="btn btn-outline" id="altCopyBtn" type="button" aria-label="Copy link without number"><i class="fas fa-copy"></i></button>
+              </div>
+            </div>
+            <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <p class="tools-note">Your link shares your username on registration buttons and your phone number on WhatsApp support links.</p>
+        </section>
+      </div>
+    </main>
+
+    <div class="assist-modal" id="assistModal" role="dialog" aria-modal="true" aria-labelledby="assistModalTitle" hidden>
+      <div class="assist-backdrop" data-close></div>
+      <div class="assist-sheet">
+        <button class="assist-close" type="button" aria-label="Close" data-close><i class="fas fa-xmark"></i></button>
+        <h3 id="assistModalTitle">How can I help you?</h3>
+        <p class="assist-sub">Choose an option to open WhatsApp.</p>
+        <div class="assist-options">
+          <a class="assist-option" data-service="guidance" target="_blank" rel="noopener"><i class="fas fa-compass"></i><span>ChatDollar Guidance</span><i class="fas fa-chevron-right chev"></i></a>
+          <a class="assist-option" data-service="website" target="_blank" rel="noopener"><i class="fas fa-code"></i><span>Website Development</span><i class="fas fa-chevron-right chev"></i></a>
+          <a class="assist-option" data-service="support" target="_blank" rel="noopener"><i class="fas fa-headset"></i><span>General Support</span><i class="fas fa-chevron-right chev"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tools-footer" style="max-width:640px;margin:0 auto 12px;padding:0 16px;opacity:.8;font-size:12px">ChatDollar.site is an independent affiliate site for MulaEarn and may earn a commission on registrations. Activation costs $4 (paid on MulaEarn). Earnings are not guaranteed.<br />&copy; <span id="year">2026</span> ChatDollar · Learn · Earn · Grow</div>
+
+    <div class="float-wa-container tools-fab" id="assistFab">
+      <div class="fab-preview" id="assistPreview" role="group" aria-label="Personal assistance">
+        <button class="fab-preview-close" id="assistPreviewClose" type="button" aria-label="Close preview">&times;</button>
+        <button class="fab-preview-body" id="assistPreviewBody" type="button" aria-haspopup="dialog" aria-controls="assistModal">
+          <strong>Need Personal Assistance?</strong>
+          <span>Chat with me on WhatsApp for guidance, support or website development inquiries.</span>
+        </button>
+      </div>
+      <button class="channelBtn float" id="assistBtn" type="button" aria-haspopup="dialog" aria-controls="assistModal"
+              aria-label="Chat on WhatsApp: choose a topic"><i class="fab fa-whatsapp" aria-hidden="true"></i></button>
+    </div>
+    <script src="/tools.js" defer></script>
+  </body>
+</html>

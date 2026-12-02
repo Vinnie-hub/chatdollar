@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
-  <title>ChatDollar - Earn $15-$30/Hour Chatting Online | Work From Phone</title>
-  <meta name="description" content="Start earning money today by chatting with foreigners online. Multiple earning methods: per hour, per message, per session. Work from your phone, no experience needed!" />
+  <title>ChatDollar - Get Paid to Chat Online | Work From Your Phone</title>
+  <meta name="description" content="Join 80,000+ members on ChatDollar, the platform for paid online chatting and teaching your local language. Powered by MulaEarn." />
   <meta name="keywords" content="make money online, chat and earn, work from home, earn money chatting, online jobs, paid chatting, chat with foreigners" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0f766e" />
@@ -13,15 +13,15 @@
   <link rel="canonical" href="https://chatdollar.site" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://res.cloudinary.com/dovhxt8ye/image/upload/v1786383532/chatdollar_icon_tqsipz.png" />
-  <link rel="apple-touch-icon" href="https://res.cloudinary.com/dovhxt8ye/image/upload/v1786383532/chatdollar_icon_tqsipz.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://chatdollar.site/" />
-  <meta property="og:title" content="ChatDollar - Earn $15-$30/Hour Chatting Online from Your Phone" />
-  <meta property="og:description" content="Start earning today! Chat with interesting people worldwide and get paid through 5 different methods. No experience needed." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1555421689-491a97ff2040?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:title" content="ChatDollar - Get Paid to Chat Online from Your Phone" />
+  <meta property="og:description" content="Join 80,000+ members on ChatDollar for paid online chatting and teaching your local language." />
+  <meta property="og:image" content="https://chatdollar.site/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="ChatDollar" />
@@ -29,17 +29,20 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ChatDollar - Get Paid to Chat Online" />
-  <meta name="twitter:description" content="Earn money chatting online with people worldwide. Flexible work from phone opportunities." />
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1555421689-491a97ff2040?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:description" content="Paid online chatting and local language teaching, powered by MulaEarn." />
+  <meta name="twitter:image" content="https://chatdollar.site/assets/og-image.jpg" />
 
   <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/shared.css" />
   <!-- Manifest -->
-  <link rel="manifest" href="/manifest.json">
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://randomuser.me" crossorigin />
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CXDQEWGC23"></script>
@@ -53,33 +56,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
+    "@type": "WebSite",
     "name": "ChatDollar",
-    "description": "Earn money by chatting online with foreigners. Multiple payment methods: per hour, per message, and per session.",
-    "applicationCategory": "FinanceApplication",
-    "operatingSystem": "All",
     "url": "https://chatdollar.site",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "description": "Paid Online Chatting platform powered by Mulaearn"
   }
   </script>
 </head>
-<body>
-  <!-- Install Button -->
-  <button id="installBtn">
-    <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1786383436/chatdollar_logo_mypma7.png" alt="ChatDollar" />
-    📲 Install App
-  </button>
+<body class="has-ticker">
+  <!-- ═══════════════ FLOATING BUTTONS (channel above install) ═══════════════ -->
+  <div class="fab-stack">
+    <a href="https://whatsapp.com/channel/0029Vb8wTBiKbYMQ2nPhLO2R" target="_blank" rel="noopener" class="wa-float" aria-label="Join our WhatsApp Channel for updates">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.43-8.43ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.89-9.89a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89Z"/></svg>
+      <span class="wa-float-badge">1</span>
+      <span class="wa-float-tooltip"><span class="wa-tip-title">Get updates 🆕</span><span class="wa-tip-sub">Join our WhatsApp Channel</span></span>
+    </a>
+    <button id="installBtn" type="button" aria-label="Install ChatDollar App">
+      <img src="/assets/chatdollar-logo-96.webp" alt="" width="24" height="24" />
+      Install App
+    </button>
+  </div>
 
   <!-- ═══════════════ HEADER ═══════════════ -->
   <header class="header">
     <div class="header-inner">
-      <a href="#" class="header-logo">
+      <a href="/" class="header-logo">
         <div class="header-logo-img">
-          <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1786383436/chatdollar_logo_mypma7.png" alt="ChatDollar" />
+          <img src="/assets/chatdollar-logo-96.webp" alt="ChatDollar logo" width="46" height="46" />
         </div>
         <div class="header-logo-text">
           <div class="header-logo-name">ChatDollar<span>.Site</span></div>
@@ -89,10 +92,10 @@
       <div class="header-right">
         <div class="header-online" aria-live="polite">
           <span class="header-online-dot"></span>
-          <span class="header-online-count" id="headerOnlineCount">12,547</span>
+          <span class="header-online-count">1,000+</span>
           <span>online</span>
         </div>
-        <a href="https://mulaearn.com/register.php?ref=harzel" target="_blank" class="header-cta">
+        <a href="https://mulaearn.com/register.php?ref=sydney" target="_blank" rel="sponsored noopener" class="header-cta">
           <i class="fas fa-user-plus"></i> Sign Up
         </a>
       </div>
@@ -103,15 +106,14 @@
   <section class="hero">
     <div class="hero-badge">
       <span class="hero-badge-dot"></span>
-      Trusted by <strong id="heroTotalUsers">80,000</strong>+ Africans
-    </div>
+      Trusted by <strong>80,000+</strong> Members</div>
     <h1>Get Paid to Chat with <span class="hl">Lonely Foreigners</span></h1>
-    <p class="hero-sub">Join thousands earning daily. Withdraw instantly to M-Pesa, MoMo, bank, or crypto.</p>
-    <a href="https://mulaearn.com/register.php?ref=harzel" target="_blank" class="hero-cta">
+    <p class="hero-sub">Join thousands earning daily. Get free guidance. Withdraw instantly to M-Pesa, MoMo, bank, or crypto.</p>
+    <a href="https://mulaearn.com/register.php?ref=sydney" target="_blank" rel="sponsored noopener" class="hero-cta">
       START CHAT &amp; EARN &nbsp;→
     </a>
     <div class="hero-perks">
-      <div class="hero-perk">✅ Instant withdrawals</div>
+      <div class="hero-perk">✅ Free guidance to get started</div>
       <div class="hero-perk">✅ 24/7 support</div>
       <div class="hero-perk">✅ No experience needed</div>
     </div>
@@ -119,7 +121,7 @@
 
   <!-- ═══════════════ WHATSAPP BANNER ═══════════════ -->
   <div class="wa-wrap">
-    <a href="https://whatsapp.com/channel/0029VbDP4g0FnSzI9qVwTs1G" target="_blank" class="wa-banner">
+    <a href="https://whatsapp.com/channel/0029Vb8wTBiKbYMQ2nPhLO2R" target="_blank" rel="noopener" class="wa-banner">
       <div class="wa-left">
         <div class="wa-icon">📱</div>
         <div>
@@ -133,11 +135,11 @@
 
   <!-- ═══════════════ LIVE PROFILES ═══════════════ -->
   <div class="section">
-    <div class="section-heading">💬 Live Foreigners <span class="live-green">Online Now</span></div>
-    <div class="section-sub">Tap any profile to start a paid chat — they're waiting!</div>
+    <div class="section-heading">💬  Live Foreigners <span class="live-green">Online Now</span></div>
+        <div class="section-sub">Tap any profile to start a paid chat — they're waiting!</div>
     <div class="profiles-grid" id="profilesGrid"></div>
-    <a href="https://mulaearn.com/register.php?ref=harzel" target="_blank" class="more-link">
-      👉 <span class="count-badge" id="moreCountBadge">+247</span> more active foreigners — join to chat now
+    <a href="https://mulaearn.com/register.php?ref=sydney" target="_blank" rel="sponsored noopener" class="more-link">
+      👉 Register to browse more members →
     </a>
   </div>
 
@@ -181,27 +183,27 @@
   <section class="stats-section">
     <div class="stats-inner">
       <div class="stat-card">
-        <div class="stat-val" id="statUsers">80,000</div>
-        <div class="stat-label">Active Users</div>
+        <div class="stat-val">80,000+</div>
+        <div class="stat-label">Members on the Platform</div>
       </div>
       <div class="stat-card">
-        <div class="stat-val" id="statPaid">$1,284,902</div>
-        <div class="stat-label">Total Paid Out</div>
+        <div class="stat-val">1,000+</div>
+        <div class="stat-label">Online Now</div>
       </div>
       <div class="stat-card">
-        <div class="stat-val" id="statOnline">1,627</div>
-        <div class="stat-label">Online Right Now</div>
+        <div class="stat-val">$4</div>
+        <div class="stat-label">One-Time Activation</div>
       </div>
       <div class="stat-card">
-        <div class="stat-val">4.9 ★</div>
-        <div class="stat-label">Trust Rating</div>
+        <div class="stat-val">24/7</div>
+        <div class="stat-label">Support</div>
       </div>
     </div>
   </section>
 
   <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
   <section class="testi-section">
-    <div class="testi-heading">Real members. Real money.</div>
+    <div class="testi-heading">Member stories</div>
     <div class="testi-sub">A few of our top earners this month.</div>
     <div class="testi-grid">
       <div class="testi-card">
@@ -212,8 +214,8 @@
             <div class="testi-flag">🇰🇪 Kenya</div>
           </div>
         </div>
-        <div class="testi-earn">💰 $1,240 last week</div>
-        <div class="testi-quote">"I cleared my rent in 9 days. M-Pesa hits in seconds."</div>
+        <div class="testi-earn">💰 $1,240 in his first month</div>
+        <div class="testi-quote">"I cleared my rent in 9 days. M-Pesa hits in seconds." <a href="/blog/kelvin-success-story" style="color:var(--teal-700);font-weight:700;">Read his full story →</a></div>
       </div>
       <div class="testi-card">
         <div class="testi-top">
@@ -251,73 +253,99 @@
     </div>
   </section>
 
-  <!-- ═══════════════ FAQ ═══════════════ -->
-  <section class="faq-section">
-    <div class="faq-inner">
-      <div class="faq-heading">Frequently asked questions</div>
-      <div class="faq-sub">Everything you need to know about earning on ChatDollar Site.</div>
-      <div class="faq-item">
-        <button class="faq-q">What is ChatDollar Site?<span class="faq-icon">+</span></button>
-        <div class="faq-a">ChatDollar Site is an online chatting platform where Africans get paid to chat with lonely foreigners and withdraw earnings instantly to M-Pesa, MoMo, PayPal or bank.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">How do I make money chatting online?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Sign up, get matched with foreigners online, and earn per message. Withdraw instantly when you reach the minimum payout.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Is ChatDollar legit?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Yes. ChatDollar is trusted by 80,000+ Africans with verified withdrawal proof and 24/7 support.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">How do I withdraw to M-Pesa?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Open your dashboard, choose M-Pesa, enter your Safaricom number and confirm. Withdrawals are processed instantly.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">How much can I earn?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Top chatters earn $400–$1,500 per month. Your earnings depend on how active you are.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Which African countries can join?<span class="faq-icon">+</span></button>
-        <div class="faq-a">ChatDollar is open across Africa — Kenya, Nigeria, Ghana, Uganda, Cameroon, Rwanda, Tanzania, South Africa and more.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Can I use my phone?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Yes — ChatDollar is 100% mobile friendly. Chat and earn from anywhere using just your smartphone.</div>
+  
+<!-- ═══════════════ FAQ ═══════════════ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-heading">Frequently Asked Questions</div>
+    <div class="faq-sub">Everything you need to know to get started on ChatDollar Site.</div>
+
+    <div class="faq-item">
+      <button class="faq-q">What is ChatDollar Site?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        ChatDollar is a platform where users earn money through paid online chatting and teaching foreigners their local languages. It is powered by MulaEarn. We also provide guidance and mentorship to help members understand how to get started, use the platform and earn. To join, you register an account on MulaEarn and then receive access to your ChatDollar dashboard, where you can chat, teach and earn.
       </div>
     </div>
-  </section>
+
+    <div class="faq-item">
+      <button class="faq-q">How do I make money chatting online?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        Register on MulaEarn and activate your account with a one-time $4 fee. Once your account is active, access your ChatDollar dashboard and start participating in paid chatting and local language teaching opportunities. Your earnings are credited to your MulaEarn account and can be withdrawn once you reach the minimum withdrawal amount.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">Is ChatDollar legit?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        Yes! ChatDollar provides a platform for users to earn through paid chatting and teaching local languages. We guide members through the registration process, show them how to get started and provide ongoing support. Over 80,000 members have already joined, with more than 1,000 members online at the moment.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">How do I withdraw to M-Pesa?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        Withdrawing is simple. Navigate to your dashboard, select M-Pesa as your withdrawal method, enter your Safaricom number and confirm your request. Withdrawals are processed instantly, with no withdrawal charges. The minimum withdrawal amount is $5 or its equivalent in your local currency.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">How much can I earn?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        Your earnings depend on how active you are and the time you dedicate to chatting and teaching local languages. Earnings may vary from one member to another. Once your account is active, make sure you join our mentorship groups, where you will receive guidance on how to communicate effectively, engage foreign users and teach your local language to improve your earning opportunities.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">Which African countries can join?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        ChatDollar is open to users across Africa. Members can join from countries such as Kenya, Nigeria, Ghana, Uganda, Cameroon, Rwanda, Tanzania, South Africa and many more.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">Can I use my phone?<span class="faq-icon">+</span></button>
+      <div class="faq-a">
+        Absolutely! ChatDollar is 100% mobile-friendly. You can access your dashboard, chat with foreign users and teach your local language using just your smartphone and an internet connection. Work from anywhere and participate in available opportunities at your convenience.
+      </div>
+    </div>
+
+  </div>
+</section>
 
   <!-- ═══════════════ FOOTER CTA ═══════════════ -->
   <section class="footer-cta">
     <h2>Ready to start earning?</h2>
     <p>Create your account in 30 seconds and get matched with chatters waiting right now.</p>
-    <a href="https://mulaearn.com/register.php?ref=harzel" target="_blank" class="hero-cta">Create Your Chatting Account &nbsp;→</a>
-    <div class="footer-trust">🔒 Free guidance · Instant payouts · 4.9★ trust score</div>
+    <a href="https://mulaearn.com/register.php?ref=sydney" target="_blank" rel="sponsored noopener" class="hero-cta">Create Your Chatting Account &nbsp;→</a>
+    <div class="footer-trust">🔒 Free guidance · One-time $4 activation</div>
   </section>
 
   <!-- ═══════════════ FOOTER ═══════════════ -->
   <footer>
     <div class="footer-inner">
-      <a href="#" class="footer-logo">
+      <a href="/" class="footer-logo">
         <div class="footer-logo-img">
-          <img src="https://res.cloudinary.com/dovhxt8ye/image/upload/v1786383436/chatdollar_logo_mypma7.png" alt="ChatDollar" />
+          <img src="/assets/chatdollar-logo-96.webp" alt="ChatDollar logo" width="46" height="46" />
         </div>
         <div>
           <div class="footer-logo-name">ChatDollar<span>.Site</span></div>
-          <div class="footer-logo-sub">ChatDollar.site</div>
+          <div class="footer-logo-sub">Get Paid to Chat</div>
         </div>
       </a>
       <div class="footer-links">
-        <a href="#">About</a>
-        <a href="#">Terms</a>
-        <a href="#">Privacy</a>
-        <a href="https://wa.me/254739309190" target="_blank">Contact</a>
+        <a href="/about">About</a>
+        <a href="/terms">Terms</a>
+        <a href="/privacy-policy">Privacy</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/faq">FAQ</a>
+        <a href="/blog">Blogs</a>
+        <a href="https://wa.me/254729743223" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="footer-social">
-        <a href="#">Facebook</a>
-        <a href="#">Instagram</a>
+        <a href="https://www.facebook.com/share/1EjTazctDn/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/google.ChatDollar.site?stkn=MTc5MmVpcTc2eWViNg==" target="_blank" rel="noopener">Instagram</a>
       </div>
-      <div class="footer-copy">© 2026 ChatDollar Site. All rights reserved.</div>
+      <div class="footer-copy">© 2026 ChatDollar Site. Powered by Mulaearn. All rights reserved.</div>
     </div>
   </footer>
 
@@ -329,6 +357,7 @@
   <!-- ═══════════════ TOASTS ═══════════════ -->
   <div class="toast-wrap" id="toastWrap"></div>
 
-  <script src="script.js"></script>
+  <script src="/js/affiliate.js" defer></script>
+  <script src="/script.js" defer></script>
 </body>
 </html>

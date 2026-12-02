@@ -1,17 +1,13 @@
 // ─── Service Worker Registration ───
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function() {
-      navigator.serviceWorker.register('/sw.js').then(function(registration) {
-        console.log('SW registered:', registration.scope);
-      }).catch(function(err) {
-        console.log('SW registration failed:', err);
-      });
+      navigator.serviceWorker.register('/sw.js').catch(function() {});
     });
   }
 
   // ─── PWA Install Prompt ───
   let deferredPrompt;
-  const installBtn = document.getElementById("installBtn");
+  const installBtn = document.getElementById("installBtn") || { style: {}, addEventListener() {} };
 
   window.addEventListener("beforeinstallprompt", (e) => {
     e.preventDefault();
@@ -79,11 +75,11 @@
       const shuffled = shuffleArray(allProfiles);
       const display = shuffled.slice(0, 12);
       grid.innerHTML = display.map((p, i) => `
-        <a href="https://mulaearn.com/register.php?ref=harzel" target="_blank" class="profile-card" style="animation-delay:${i * 0.04}s">
+        <a href="${(window.ChatDollar && ChatDollar.registerUrl()) || 'https://mulaearn.com/register.php?ref=sydney'}" target="_blank" rel="sponsored noopener" class="profile-card" style="animation-delay:${i * 0.04}s">
           <div class="pc-banner"></div>
           <div class="pc-body">
             <div class="pc-avatar-wrap">
-              <img class="pc-avatar" src="${p.img}" alt="${p.name}" loading="lazy" />
+              <img class="pc-avatar" src="${p.img}" alt="${p.name}" width="46" height="46" loading="lazy" decoding="async" />
               <div class="pc-dot"></div>
             </div>
             <div class="pc-info">
@@ -103,20 +99,20 @@
     }
 
     renderProfiles();
-    setInterval(renderProfiles, 7000);
+    setInterval(() => { if (!document.hidden) renderProfiles(); }, 20000);
 
     // Ticker
     const tickerItems = [
       { name: "Aisha M.", amt: "$34.50", method: "M-Pesa" },
       { name: "John K.", amt: "$18.00", method: "Bank" },
       { name: "Fatima B.", amt: "$62.00", method: "MoMo" },
-      { name: "Emeka O.", amt: "$27.50", method: "PayPal" },
+      { name: "Emeka O.", amt: "$27.50", method: "Airtel Money" },
       { name: "Grace N.", amt: "$45.00", method: "M-Pesa" },
       { name: "David A.", amt: "$89.00", method: "Bank" },
       { name: "Amina S.", amt: "$21.00", method: "MoMo" },
       { name: "Kweku T.", amt: "$53.50", method: "M-Pesa" },
       { name: "Brian M.", amt: "$71.00", method: "Bank" },
-      { name: "Lydia K.", amt: "$38.00", method: "PayPal" }
+      { name: "Lydia K.", amt: "$38.00", method: "Airtel Money" }
     ];
 
     const tickerTrack = document.getElementById('tickerTrack');
@@ -139,63 +135,22 @@
         const wasOpen = item.classList.contains('open');
         document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
         if (!wasOpen) item.classList.add('open');
+        document.querySelectorAll('.faq-q').forEach(b => b.setAttribute('aria-expanded', b.closest('.faq-item').classList.contains('open') ? 'true' : 'false'));
       });
     });
-
-    // Live stats
-    let heroCount = 12547;
-    let totalPaid = 1284902;
-    let totalUsers = 80432;
-
-    function animateValue(el, value, isCurrency = false) {
-      if (!el) return;
-      el.classList.add('updating');
-      el.textContent = isCurrency ? '$' + value.toLocaleString() : value.toLocaleString();
-      setTimeout(() => el.classList.remove('updating'), 400);
-    }
-
-    function updateStats() {
-      const heroChange = Math.floor(Math.random() * 31) - 10;
-      heroCount = Math.max(12100, heroCount + heroChange);
-
-      const headerCount = document.getElementById('headerOnlineCount');
-      if (headerCount) headerCount.textContent = heroCount.toLocaleString();
-
-      const statOnline = Math.floor(heroCount / 7.5);
-      const statOnlineEl = document.getElementById('statOnline');
-      if (statOnlineEl) statOnlineEl.textContent = statOnline.toLocaleString();
-
-      const paidIncrease = Math.floor(Math.random() * 15) + 3;
-      totalPaid += paidIncrease;
-      animateValue(document.getElementById('statPaid'), totalPaid, true);
-
-      if (Math.random() > 0.6) {
-        totalUsers += Math.floor(Math.random() * 3) + 1;
-        animateValue(document.getElementById('statUsers'), totalUsers);
-        const heroUsers = document.getElementById('heroTotalUsers');
-        if (heroUsers) heroUsers.textContent = totalUsers.toLocaleString();
-      }
-
-      const moreCount = Math.floor(heroCount / 3.5) + Math.floor(Math.random() * 30);
-      const moreBadge = document.getElementById('moreCountBadge');
-      if (moreBadge) moreBadge.textContent = '+' + moreCount.toLocaleString();
-    }
-
-    updateStats();
-    setInterval(updateStats, 3000);
 
     // Toasts
     const toastData = [
       ['Aisha M.', '$34.50', 'M-Pesa'],
       ['Kelvin O.', '$22.00', 'M-Pesa'],
       ['Fatima B.', '$62.00', 'MoMo'],
-      ['Emeka O.', '$27.50', 'PayPal'],
+      ['Emeka O.', '$27.50', 'Airtel Money'],
       ['Grace N.', '$45.00', 'M-Pesa'],
       ['David A.', '$89.00', 'bank'],
       ['Amina S.', '$21.00', 'MoMo'],
       ['Kweku T.', '$53.50', 'M-Pesa'],
       ['Sipho D.', '$118.00', 'bank'],
-      ['Amaka N.', '$37.00', 'PayPal'],
+      ['Amaka N.', '$37.00', 'Airtel Money'],
       ['Brian M.', '$29.50', 'M-Pesa'],
       ['Lydia K.', '$44.00', 'MoMo']
     ];
@@ -215,7 +170,6 @@
         <div class="t-body">
           <div class="t-line"><strong>${d[0]}</strong> withdrew <span class="t-green">${d[1]}</span> · ${d[2]}</div>
         </div>
-        <div class="t-ago">${Math.floor(Math.random() * 3) + 1}m ago</div>
       `;
       toastWrap.appendChild(el);
       while (toastWrap.children.length > 2) toastWrap.removeChild(toastWrap.firstChild);
