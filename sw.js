@@ -1,7 +1,7 @@
 // ChatDollar service worker
 // Pages: network-first (visitors always get the latest content, cache only when offline).
 // Static assets (images, css, js, fonts): stale-while-revalidate for speed.
-const CACHE_NAME = "chatdollar-v3";
+const CACHE_NAME = "chatdollar-v4";
 const PRECACHE = ["/", "/style.css", "/shared.css", "/script.js", "/manifest.json", "/assets/chatdollar-logo-96.webp"];
 
 self.addEventListener("install", (event) => {
