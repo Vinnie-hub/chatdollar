@@ -14,7 +14,7 @@ Static affiliate website for [MulaEarn](https://mulaearn.com). No build step: de
 - `assets/` – optimized logo, favicons, app icons and `og-image.jpg` (1200x630 share image)
 
 ## Referral links
-`https://chatdollar.site/?ref=username` – `ref` replaces the referral ID in every MulaEarn register button and is remembered per visitor. With no parameter, the referral IDs written in the HTML are used.
+`https://chatdollar.site/?ref=username&c=<coded number>` – `ref` replaces the referral ID in every MulaEarn register button; `c` swaps the WhatsApp support number. Both are remembered per visitor. With no parameter, the referral IDs written in the HTML are used.
 
 ## Homepage live behaviour (`script.js`)
 - **Online now** (header + stats card) changes a few seconds after every profile rotation (every 20s) by a small random amount and glides to the new number. Range follows the visitor's local time: about 1,000-2,000 by day, always above 2,000 from 6pm to midnight (max 2,500). Edit `ONLINE_BANDS` to tune it.
@@ -24,5 +24,3 @@ Static affiliate website for [MulaEarn](https://mulaearn.com). No build step: de
 - WhatsApp contact: `254729743223` (https://wa.me/254729743223)
 - WhatsApp channel: https://whatsapp.com/channel/0029Vb8wTBiKbYMQ2nPhLO2R
 
-## Images
-All Cloudinary images were removed. Everything is served from `/assets` and `/blog/image` (blog images have 640px and 1200px WebP versions).
