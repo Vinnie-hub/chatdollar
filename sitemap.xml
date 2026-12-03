@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://chatdollar.site/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
-  <url><loc>https://chatdollar.site/about</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://chatdollar.site/how-it-works</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
-  <url><loc>https://chatdollar.site/faq</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://chatdollar.site/blog</loc><lastmod>2026-12-02</lastmod><priority>0.9</priority></url>
-  <url><loc>https://chatdollar.site/blog/avoid-online-job-scams</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/blog/chat-guidelines-for-beginners</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/blog/how-to-earn-money-chatting-online</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/blog/is-chatdollar-legit</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/blog/kelvin-success-story</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/blog/mpesa-side-hustles-2026</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/blog/withdraw-money-chatdollar-mpesa</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://chatdollar.site/privacy-policy</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
-  <url><loc>https://chatdollar.site/terms</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+  <url><loc>https://chatdollar.site/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://chatdollar.site/about</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chatdollar.site/how-it-works</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://chatdollar.site/faq</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chatdollar.site/blog</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://chatdollar.site/blog/how-to-earn-money-chatting-online</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chatdollar.site/blog/is-chatdollar-legit</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chatdollar.site/blog/withdraw-money-chatdollar-mpesa</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chatdollar.site/blog/avoid-online-job-scams</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chatdollar.site/blog/chat-guidelines-for-beginners</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chatdollar.site/blog/kelvin-success-story</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chatdollar.site/blog/mpesa-side-hustles-2026</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chatdollar.site/privacy-policy</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

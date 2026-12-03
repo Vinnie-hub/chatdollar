@@ -67,26 +67,15 @@
           <p class="eyebrow"><i class="fas fa-link"></i> Free ChatDollar Tool</p>
           <h1 id="toolTitle">ChatDollar Marketing Link Generator</h1>
           <p class="tagline">Create your personalized marketing link in seconds.</p>
-          <p class="lead">Enter your ChatDollar referral username to get your personal marketing link. Anyone who registers through it is credited to you.</p>
+          <p class="lead">Enter your MulaEarn username to get your personal marketing link. Every person who registers through it earns you a referral bonus.</p>
 
-          <label class="field-label" for="refInput">Your referral username</label>
+          <label class="field-label" for="refInput">Your username</label>
           <div class="field-wrap">
             <i class="fas fa-user" aria-hidden="true"></i>
             <input class="field" id="refInput" type="text" inputmode="text" autocomplete="off" autocapitalize="none"
                    autocorrect="off" spellcheck="false" maxlength="40" placeholder="e.g. sydney" aria-describedby="refHint" />
           </div>
           <p class="field-hint" id="refHint" role="status" aria-live="polite"></p>
-
-          <label class="field-label" for="waInput">Your WhatsApp number <span class="optional">(optional)</span></label>
-          <div class="phone-row">
-            <select class="field select" id="ccSelect" aria-label="Country code"></select>
-            <div class="field-wrap">
-              <i class="fab fa-whatsapp" aria-hidden="true"></i>
-              <input class="field" id="waInput" type="tel" inputmode="tel" autocomplete="tel-national" autocorrect="off"
-                     spellcheck="false" maxlength="22" placeholder="e.g. 0712 345 678" aria-describedby="waHint" />
-            </div>
-          </div>
-          <p class="field-hint" id="waHint" role="status" aria-live="polite"></p>
 
           <div class="result">
             <p class="result-label">Your marketing link</p>
@@ -95,17 +84,10 @@
               <button class="btn btn-solid" id="copyBtn" type="button" disabled><i class="fas fa-copy"></i> Copy Link</button>
               <a class="btn btn-wa is-disabled" id="waBtn" aria-disabled="true"><i class="fab fa-whatsapp"></i> Share on WhatsApp</a>
             </div>
-            <div class="alt-link" id="altLink" hidden>
-              <p class="result-label">Link without your number</p>
-              <div class="alt-row">
-                <div class="link-box alt-box" id="altBox"></div>
-                <button class="btn btn-outline" id="altCopyBtn" type="button" aria-label="Copy link without number"><i class="fas fa-copy"></i></button>
-              </div>
-            </div>
             <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
           </div>
 
-          <p class="tools-note">Your link shares your username on registration buttons and your phone number on WhatsApp support links.</p>
+          <p class="tools-note"><i class="fas fa-circle-info" aria-hidden="true"></i> Your username is added to every registration button on the ChatDollar site, so each sign-up is credited to you.</p>
         </section>
       </div>
     </main>
@@ -113,29 +95,33 @@
     <div class="assist-modal" id="assistModal" role="dialog" aria-modal="true" aria-labelledby="assistModalTitle" hidden>
       <div class="assist-backdrop" data-close></div>
       <div class="assist-sheet">
+        <span class="assist-grab" aria-hidden="true"></span>
         <button class="assist-close" type="button" aria-label="Close" data-close><i class="fas fa-xmark"></i></button>
-        <h3 id="assistModalTitle">How can I help you?</h3>
-        <p class="assist-sub">Choose an option to open WhatsApp.</p>
-        <div class="assist-options">
-          <a class="assist-option" data-service="guidance" target="_blank" rel="noopener"><i class="fas fa-compass"></i><span>ChatDollar Guidance</span><i class="fas fa-chevron-right chev"></i></a>
-          <a class="assist-option" data-service="website" target="_blank" rel="noopener"><i class="fas fa-code"></i><span>Website Development</span><i class="fas fa-chevron-right chev"></i></a>
-          <a class="assist-option" data-service="support" target="_blank" rel="noopener"><i class="fas fa-headset"></i><span>General Support</span><i class="fas fa-chevron-right chev"></i></a>
-        </div>
+        <div class="assist-badge" aria-hidden="true"><i class="fas fa-code"></i></div>
+        <h3 id="assistModalTitle">Need a website built?</h3>
+        <p class="assist-sub">I design and develop fast, mobile-friendly websites that are ready to rank on Google.</p>
+        <ul class="assist-points">
+          <li><i class="fas fa-check" aria-hidden="true"></i> Business &amp; landing pages</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> Blogs &amp; affiliate sites</li>
+          <li><i class="fas fa-check" aria-hidden="true"></i> SEO-ready &amp; mobile-first</li>
+        </ul>
+        <a class="assist-cta" id="assistCta" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
+        <p class="assist-foot">Opens WhatsApp with a ready-to-send message.</p>
       </div>
     </div>
 
-    <div class="tools-footer" style="max-width:640px;margin:0 auto 12px;padding:0 16px;opacity:.8;font-size:12px">ChatDollar.site is an independent affiliate site for MulaEarn and may earn a commission on registrations. Activation costs $4 (paid on MulaEarn). Earnings are not guaranteed.<br />&copy; <span id="year">2026</span> ChatDollar · Learn · Earn · Grow</div>
+    <div class="tools-footer" style="max-width:640px;margin:0 auto 12px;padding:0 16px;opacity:.8;font-size:12px"><span id="year">2026</span> ChatDollar · Learn · Earn · Grow</div>
 
     <div class="float-wa-container tools-fab" id="assistFab">
-      <div class="fab-preview" id="assistPreview" role="group" aria-label="Personal assistance">
-        <button class="fab-preview-close" id="assistPreviewClose" type="button" aria-label="Close preview">&times;</button>
+      <div class="fab-preview" id="assistPreview" role="group" aria-label="Website development services">
+        <button class="fab-preview-close" id="assistPreviewClose" type="button" aria-label="Dismiss">&times;</button>
         <button class="fab-preview-body" id="assistPreviewBody" type="button" aria-haspopup="dialog" aria-controls="assistModal">
-          <strong>Need Personal Assistance?</strong>
-          <span>Chat with me on WhatsApp for guidance, support or website development inquiries.</span>
+          <strong>Need a website?</strong>
+          <span>Website development &middot; chat on WhatsApp</span>
         </button>
       </div>
       <button class="channelBtn float" id="assistBtn" type="button" aria-haspopup="dialog" aria-controls="assistModal"
-              aria-label="Chat on WhatsApp: choose a topic"><i class="fab fa-whatsapp" aria-hidden="true"></i></button>
+              aria-label="Website development: chat on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></button>
     </div>
     <script src="/tools.js" defer></script>
   </body>
