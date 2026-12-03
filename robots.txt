@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /tools
+Disallow: /tools.html
 
 Sitemap: https://chatdollar.site/sitemap.xml

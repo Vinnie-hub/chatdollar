@@ -1,7 +1,7 @@
 {
   "name": "ChatDollar Site",
   "short_name": "ChatDollar",
-  "description": "Independent guide to paid online chatting on MulaEarn.",
+  "description": "Guide to paid online chatting and teaching your local language on MulaEarn.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -10,8 +10,29 @@
   "background_color": "#ffffff",
   "theme_color": "#0E7C7B",
   "icons": [
-    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "en",
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
   ]
 }
