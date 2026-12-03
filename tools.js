@@ -2,7 +2,7 @@
   "use strict";
   var BASE = "https://chatdollar.site/";
   var STORE = "ChatDollar-tools-username";
-  var DEV_WA = "254729743223"; /* website development enquiries */
+  var DEV_WA = "254707995729"; /* website development enquiries */
   var DEV_MSG = "Hello, I'm interested in website development services and would like to discuss my project.";
   var root = document.documentElement;
   var $ = function (s) { return document.querySelector(s); };
