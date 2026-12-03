@@ -4,6 +4,17 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.chatdollar.site"
+        }
+      ],
+      "destination": "https://chatdollar.site/$1",
+      "permanent": true
+    },
+    {
       "source": "/blogs",
       "destination": "/blog",
       "permanent": true

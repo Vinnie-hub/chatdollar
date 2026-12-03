@@ -14,7 +14,8 @@ Static affiliate website for [MulaEarn](https://mulaearn.com). No build step: de
 - `assets/` – optimized logo, favicons, app icons and `og-image.jpg` (1200x630 share image)
 
 ## Referral links
-`https://chatdollar.site/?ref=username` – `ref` replaces the referral ID in every MulaEarn register button and is remembered per visitor. With no parameter, the referral IDs written in the HTML are used.
+`https://chatdollar.site/?ref=username&c=<coded number>` – `ref` replaces the referral ID in every MulaEarn register button; `c` swaps the WhatsApp support number. Both are remembered per visitor. With no parameter, the referral IDs written in the HTML are used.
+
 
 ## Contact & channel
 - WhatsApp contact: `254729743223` (https://wa.me/254729743223)
