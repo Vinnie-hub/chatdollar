@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transaction History · ChatDollar</title>
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body data-page="transactions">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="content">
+    <header class="topbar" id="topbar"></header>
+    <main class="page">
+<div class="page-head"><div><h2>Transaction history</h2><p>Every conversation earning and withdrawal in one place.</p></div></div>
+<div class="card" style="margin-bottom:16px"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+ <div class="seg" id="typeSeg"><button data-t="all" class="on">All</button><button data-t="earning">Earnings</button><button data-t="withdrawal">Withdrawals</button><button data-t="pending">Pending</button><button data-t="completed">Completed</button></div>
+ <div class="search" style="min-width:240px;flex:1;max-width:360px"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="tq" class="input" type="search" placeholder="Search ID or description"></div></div>
+ <p class="muted small" id="tSum" style="margin-top:12px"></p></div>
+<div id="tx"></div></main>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/transactions.js"></script>
+</body>
+</html>

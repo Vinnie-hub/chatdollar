@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Withdrawals · ChatDollar</title>
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body data-page="withdrawals">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="content">
+    <header class="topbar" id="topbar"></header>
+    <main class="page">
+<div class="page-head"><div><h2>Withdrawals</h2><p>Request a payout of your available balance. Requests move from Pending to Processing to Completed within a minute.</p></div></div>
+<div class="two-col">
+ <div class="card"><h3 style="margin-bottom:14px">New withdrawal</h3>
+ <form id="wForm" novalidate>
+  <div class="field" id="fAmount"><label for="amount">Amount (USD)</label><div class="input-wrap"><span class="pre">$</span><input id="amount" class="input padl" inputmode="decimal" placeholder="0.00" autocomplete="off"></div><span class="hint" id="amountHint"></span><span class="err"></span></div>
+  <div class="field" id="fMethod"><span class="lbl-text">Payment method</span><div class="method-grid">
+   <label class="method"><input type="radio" name="method" value="M-Pesa" checked>M-Pesa<small>Mobile money</small></label>
+   <label class="method"><input type="radio" name="method" value="Bank transfer">Bank transfer<small>Local bank</small></label>
+   <label class="method"><input type="radio" name="method" value="PayPal">PayPal<small>Email account</small></label></div><span class="err"></span></div>
+  <div class="field" id="fBank" hidden><label for="bank">Bank name</label><input id="bank" class="input" placeholder="e.g. Equity Bank"><span class="err"></span></div>
+  <div class="field" id="fAccount"><label for="account" id="accountLbl">M-Pesa phone number</label><input id="account" class="input" placeholder="+254 712 345 678"><span class="err"></span></div>
+  <button class="btn block" id="wBtn">Withdraw</button>
+ </form></div>
+ <div class="card" id="balCard"></div>
+</div>
+<div class="section-title"><h3>Withdrawal history</h3></div><div id="wHist"></div></main>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/withdrawals.js"></script>
+</body>
+</html>

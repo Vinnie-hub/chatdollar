@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Earnings · ChatDollar</title>
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body data-page="earnings">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="content">
+    <header class="topbar" id="topbar"></header>
+    <main class="page">
+<div class="page-head"><div><h2>My earnings</h2><p>Your earnings from qualifying messages.</p></div><a class="btn" href="withdrawals.html">Withdraw funds</a></div>
+<div class="grid cols-4" id="stats"></div>
+<div class="card" style="margin-top:16px"><div class="card-head"><h3>Earnings overview</h3><div class="seg" id="viewSeg"><button data-v="daily" class="on">Daily</button><button data-v="weekly">Weekly</button><button data-v="monthly">Monthly</button></div></div><div id="chartSum" class="chart-total"></div><div id="chart"></div></div>
+<div class="card" style="margin-top:16px"><div class="card-head"><h3>Earnings history</h3><div class="seg" id="rangeSeg"><button data-r="today">Today</button><button data-r="week">This week</button><button data-r="month">This month</button><button data-r="all" class="on">All time</button></div></div><div id="histSum" class="muted small" style="margin-bottom:10px"></div><div id="hist"></div></div></main>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/earnings.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover People · ChatDollar</title>
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body data-page="discover">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="content">
+    <header class="topbar" id="topbar"></header>
+    <main class="page">
+<div class="page-head"><div><h2>Discover people</h2><p>Foreigners who want to connect with Africans. Pick a topic you can help with and start chatting.</p></div></div>
+<div class="card" style="margin-bottom:16px"><div class="filters">
+ <div class="field search"><label for="q">Search</label><div class="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="q" class="input" type="search" placeholder="Name, country, language or topic"></div></div>
+ <div class="field"><label for="fCountry">Country</label><select id="fCountry" class="input"></select></div>
+ <div class="field"><label for="fActivity">Activity</label><select id="fActivity" class="input"></select></div>
+ <div class="field"><label for="fLang">Language</label><select id="fLang" class="input"></select></div>
+ <div class="field"><label for="fOnline">Availability</label><select id="fOnline" class="input"><option value="">Anyone</option><option value="on">Online now</option></select></div>
+ <div class="field"><label for="fRate">Rate</label><select id="fRate" class="input"><option value="">Any rate</option><option value="lo">Up to $0.05</option><option value="mid">$0.06 – $0.07</option><option value="hi">$0.08 and above</option></select></div>
+</div><div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;flex-wrap:wrap;gap:8px"><span class="muted" id="count"></span><button class="btn ghost sm" id="reset">Reset filters</button></div></div>
+<div class="grid cols-3" id="results"></div></main>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+<script src="js/discover.js"></script>
+</body>
+</html>
