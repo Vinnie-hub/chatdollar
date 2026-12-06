@@ -2,7 +2,7 @@
  * ChatDollar – referral + support-number handling (shared by every page).
  *
  * Links made by /tools look like:  https://chatdollar.site/?ref=username&c=<coded-whatsapp-number>
- *  - ref : replaces the referral ID on every "register" button that points to MulaEarn
+ *  - ref : replaces the referral ID on every "register" button that points to LipaHub
  *  - c   : coded WhatsApp number (see encodeWa() in tools.js) used for support/contact links
  * Both are remembered in localStorage so the visitor keeps the same referrer on every page.
  * If nothing is supplied, the referral IDs written in the HTML are left untouched.
@@ -50,7 +50,7 @@
   }
 
   function patch(root) {
-    (root || document).querySelectorAll('a[href*="mulaearn.com"]').forEach(function (a) {
+    (root || document).querySelectorAll('a[href*="lipahub.com"]').forEach(function (a) {
       if (/register/i.test(a.href)) a.href = withRef(a.href);
       if (a.target === "_blank") a.rel = "sponsored noopener";
     });
@@ -63,7 +63,7 @@
 
   /* Exposed so dynamically-rendered cards (script.js) use the same URL */
   window.ChatDollar = {
-    registerUrl: function () { return withRef("https://mulaearn.com/register.php?ref=sydney"); },
+    registerUrl: function () { return withRef("https://lipahub.com/register.php?ref=sydney"); },
     patch: patch
   };
 

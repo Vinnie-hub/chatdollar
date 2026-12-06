@@ -115,7 +115,7 @@ const allProfiles = [
       });
       saveStatus();
       grid.innerHTML = display.map((p, i) => `
-        <a href="${(window.ChatDollar && ChatDollar.registerUrl()) || 'https://mulaearn.com/register.php?ref=sydney'}" target="_blank" rel="sponsored noopener" class="profile-card" style="animation-delay:${i * 0.04}s">
+        <a href="${(window.ChatDollar && ChatDollar.registerUrl()) || 'https://lipahub.com/register.php?ref=sydney'}" target="_blank" rel="sponsored noopener" class="profile-card" style="animation-delay:${i * 0.04}s">
           <div class="pc-banner"></div>
           <div class="pc-body">
             <div class="pc-avatar-wrap">
