@@ -67,14 +67,14 @@
     $('chatEmpty').hidden = true; $('pane').hidden = false;
     $('layout').classList.add('show-conv');
     renderHeader(); renderMessages(); renderList();
-    history.replaceState(null, '', 'chats.html?with=' + pid);
+    history.replaceState(null, '', 'chats?with=' + pid);
     if (!isNarrow()) $('msgInput').focus();
   }
   function closeToList() {
     active = null; CD.activeChat = null;
     $('layout').classList.remove('show-conv');
     $('pane').hidden = true; $('chatEmpty').hidden = false; $('info').innerHTML = '';
-    history.replaceState(null, '', 'chats.html'); renderList();
+    history.replaceState(null, '', 'chats'); renderList();
   }
 
   /* ---------- sending ---------- */

@@ -18,7 +18,7 @@
     row('Currency display', 'Amounts are stored in USD and converted for display using fixed rates', sel('currency', Object.keys(CD.CURRENCIES).map(function (k) { return [k, k + ' – ' + CD.CURRENCIES[k].name]; }))) +
     row('Time format', 'Used for message and transaction times', sel('timeFormat', [['12h', '12-hour (3:45 PM)'], ['24h', '24-hour (15:45)']])) + '</div>' +
     '<div class="card" style="margin-bottom:16px"><h3>Account</h3>' +
-    row('Signed in as', E(CD.state.user.email), '<a class="btn ghost sm" href="profile.html">Edit profile</a>') +
+    row('Signed in as', E(CD.state.user.email), '<a class="btn ghost sm" href="profile">Edit profile</a>') +
     row('Data', 'Restore sample conversations, earnings and withdrawals. Your profile and settings are kept.', '<button class="btn danger sm" id="resetBtn">Reset data</button>') +
     row('Start over', 'Erase everything on this device and return to the welcome page', '<button class="btn danger sm" id="wipeBtn">Clear all data</button>') + '</div>';
 
@@ -35,7 +35,7 @@
   };
   document.getElementById('wipeBtn').onclick = function () {
     APP.confirmBox({ title: 'Clear all data?', message: 'This removes your details and all data from this browser.', confirmText: 'Clear everything', danger: true }).then(function (yes) {
-      if (yes) { CD.clearAll(); location.href = 'index.html'; }
+      if (yes) { CD.clearAll(); location.href = 'welcome'; }
     });
   };
 })();

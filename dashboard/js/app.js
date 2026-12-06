@@ -141,35 +141,35 @@
 
   /* ---------------- shell ---------------- */
   var NAV = [
-    { href: 'dashboard.html', key: 'dashboard', label: 'Dashboard', icon: 'home' },
-    { href: 'discover.html', key: 'discover', label: 'Discover People', icon: 'compass' },
-    { href: 'chats.html', key: 'chats', label: 'My Chats', icon: 'chat', badge: true },
-    { href: 'connections.html', key: 'connections', label: 'My Connections', icon: 'users' },
-    { href: 'earnings.html', key: 'earnings', label: 'My Earnings', icon: 'trend' },
-    { href: 'withdrawals.html', key: 'withdrawals', label: 'Withdrawals', icon: 'card' },
-    { href: 'transactions.html', key: 'transactions', label: 'Transaction History', icon: 'list' },
-    { href: 'profile.html', key: 'profile', label: 'My Profile', icon: 'user' },
-    { href: 'settings.html', key: 'settings', label: 'Settings', icon: 'sliders' }
+    { href: './', key: 'dashboard', label: 'Dashboard', icon: 'home' },
+    { href: 'discover', key: 'discover', label: 'Discover People', icon: 'compass' },
+    { href: 'chats', key: 'chats', label: 'My Chats', icon: 'chat', badge: true },
+    { href: 'connections', key: 'connections', label: 'My Connections', icon: 'users' },
+    { href: 'earnings', key: 'earnings', label: 'My Earnings', icon: 'trend' },
+    { href: 'withdrawals', key: 'withdrawals', label: 'Withdrawals', icon: 'card' },
+    { href: 'transactions', key: 'transactions', label: 'Transaction History', icon: 'list' },
+    { href: 'profile', key: 'profile', label: 'My Profile', icon: 'user' },
+    { href: 'settings', key: 'settings', label: 'Settings', icon: 'sliders' }
   ];
 
   function buildShell() {
     var sb = document.getElementById('sidebar'), tb = document.getElementById('topbar');
     if (!sb || !tb) return;
     var current = NAV.filter(function (n) { return n.key === page; })[0];
-    sb.innerHTML = '<a class="brand" href="dashboard.html" aria-label="ChatDollar home">' + LOGO + '<span class="brand-text"><span class="brand-name">ChatDollar<b>.Site</b></span><span class="brand-tag">Get paid to chat</span></span></a>' +
+    sb.innerHTML = '<a class="brand" href="./" aria-label="ChatDollar home">' + LOGO + '<span class="brand-text"><span class="brand-name">ChatDollar<b>.Site</b></span><span class="brand-tag">Get paid to chat</span></span></a>' +
       '<nav class="nav" aria-label="Main">' + NAV.map(function (n) {
         return '<a href="' + n.href + '" class="' + (n.key === page ? 'active' : '') + '" title="' + n.label + '"' + (n.key === page ? ' aria-current="page"' : '') + '>' + icon(n.icon) + '<span class="label">' + n.label + '</span>' + (n.badge ? '<span class="badge-count" id="navUnread" hidden></span><i class="dot" id="navDot" hidden></i>' : '') + '</a>';
       }).join('') + '</nav>' +
       '<button class="side-status" id="sideStatus" type="button"><span class="sdot"></span><span id="sideStatusTxt"></span></button>';
-    tb.innerHTML = '<a class="top-brand" href="dashboard.html" aria-label="ChatDollar home">' + LOGO + '<span class="brand-name">ChatDollar<b>.Site</b></span></a>' +
+    tb.innerHTML = '<a class="top-brand" href="./" aria-label="ChatDollar home">' + LOGO + '<span class="brand-name">ChatDollar<b>.Site</b></span></a>' +
       '<button class="icon-btn" id="menuBtn" aria-label="Open menu">' + icon('menu') + '</button>' +
       '<button class="icon-btn" id="collapseBtn" aria-label="Collapse sidebar">' + icon('collapse') + '</button>' +
       '<h1>' + (current ? current.label : '') + '</h1><span class="spacer"></span>' +
-      '<a class="header-online" href="discover.html" title="Foreigners online right now"><span class="od"></span><b data-online-count></b><span>online</span></a>' +
-      '<a class="chip money" href="earnings.html" title="Available balance"><span class="lt-d">Balance</span><span class="lt-m">Earn</span> <b id="topBalance"></b></a>' +
-      '<a class="chip country-chip" href="profile.html" title="Your country"><span id="topFlag"></span><span id="topCountry"></span></a>' +
+      '<a class="header-online" href="discover" title="Foreigners online right now"><span class="od"></span><b data-online-count></b><span>online</span></a>' +
+      '<a class="chip money" href="earnings" title="Available balance"><span class="lt-d">Balance</span><span class="lt-m">Earn</span> <b id="topBalance"></b></a>' +
+      '<a class="chip country-chip" href="profile" title="Your country"><span id="topFlag"></span><span id="topCountry"></span></a>' +
       '<button class="chip status-btn" id="statusBtn" title="Click to change availability"><span class="sdot"></span><span id="statusTxt"></span></button>' +
-      '<a class="top-user" href="profile.html" title="My profile"><img id="topAv" alt=""><span id="topName"></span></a>';
+      '<a class="top-user" href="profile" title="My profile"><img id="topAv" alt=""><span id="topName"></span></a>';
     var ov = document.createElement('div'); ov.className = 'overlay'; ov.hidden = true; document.body.appendChild(ov);
     function setNav(open) { document.body.classList.toggle('nav-open', open); ov.hidden = !open; }
     document.getElementById('menuBtn').onclick = function () { setNav(true); };
@@ -222,7 +222,7 @@
   /* ---------------- global events ---------------- */
   document.addEventListener('click', function (e) {
     var chat = e.target.closest('[data-chat]');
-    if (chat) { var id = chat.getAttribute('data-chat'); if (CD.startChat(id)) location.href = 'chats.html?with=' + encodeURIComponent(id); return; }
+    if (chat) { var id = chat.getAttribute('data-chat'); if (CD.startChat(id)) location.href = 'chats?with=' + encodeURIComponent(id); return; }
     var view = e.target.closest('[data-view]');
     if (view) { openProfile(view.getAttribute('data-view')); return; }
     var conn = e.target.closest('[data-connect]');
@@ -284,7 +284,7 @@
     profileCard: profileCard, openProfile: openProfile, toggleConn: toggleConn, barChart: barChart, tagInput: tagInput, refreshShell: refreshShell };
 
   /* ---------------- guard & boot ---------------- */
-  if (page !== 'index' && !CD.state.onboarded) { location.replace('index.html'); return; }
+  if (page !== 'index' && !CD.state.onboarded) { location.replace('welcome'); return; }
   if (page !== 'index') { buildShell(); buildFooter(); }
   if (!document.getElementById('toasts')) { var tc = document.createElement('div'); tc.id = 'toasts'; tc.setAttribute('aria-live', 'polite'); document.body.appendChild(tc); }
 

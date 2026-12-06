@@ -21,7 +21,7 @@
     var cls = 'card stat hero' + (prev.available !== undefined && prev.available !== st.available ? ' pulse' : '');
     prev.available = st.available;
     var extra = can
-      ? '<a class="btn orange sm wd-btn" href="withdrawals.html">Withdraw</a>'
+      ? '<a class="btn orange sm wd-btn" href="withdrawals">Withdraw</a>'
       : '<div class="wd-progress"><div class="bar"><i style="width:' + Math.min(100, st.available / min * 100).toFixed(0) + '%"></i></div><small>' + CD.money(min - st.available) + ' more to reach the ' + CD.money(min) + ' minimum</small></div>';
     return '<div class="' + cls + '"><div class="lbl"><span class="ico">' + APP.icon('wallet') + '</span>Available balance</div><div class="bal-row"><div class="val">' + CD.money(st.available) + '</div>' + (can ? extra : '') + '</div><div class="sub">' + (can ? 'Ready to withdraw' : 'Keep chatting to unlock withdrawals') + '</div>' + (can ? '' : extra) + '</div>';
   }
@@ -84,7 +84,7 @@
       '<p class="sub">' + greeting() + (on ? '. You are online and ready to earn.' : '. You are offline. Switch on to keep earning.') + '</p></div></div>' +
       '<div class="hd-side"><span class="hd-date">' + now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) + '</span>' +
       '<button class="chip' + (on ? '' : ' off') + '" id="dashStatus"><span class="sdot"></span>' + (on ? 'Available' : 'Unavailable') + '</button>' +
-      '<a class="hero-cta" href="discover.html">Start chatting →</a></div></section>' +
+      '<a class="hero-cta" href="discover">Start chatting →</a></div></section>' +
 
       /* money */
       '<div class="section-title"><h3>Financial overview</h3></div>' +
@@ -97,19 +97,19 @@
       '<div class="grid cols-4">' + mini('chat', st.conversations, 'Total conversations') + mini('send', st.sent, 'Messages sent') + mini('down', st.received, 'Messages received') + mini('users', st.connected, 'People connected with') + '</div>' +
 
       /* chart + recent */
-      '<div class="dash-grid"><section class="card"><div class="card-head"><h3>Weekly earnings</h3><a href="earnings.html" class="small"><b>Full report</b></a></div>' +
+      '<div class="dash-grid"><section class="card"><div class="card-head"><h3>Weekly earnings</h3><a href="earnings" class="small"><b>Full report</b></a></div>' +
       '<div class="chart-total"><div><b>' + CD.money(weekTotal) + '</b><span>Last 7 days</span></div></div><div id="wk"></div></section>' +
-      '<section class="card"><div class="card-head"><h3>Recent conversations</h3><a href="chats.html" class="small"><b>Open chats</b></a></div><div class="recent">' +
+      '<section class="card"><div class="card-head"><h3>Recent conversations</h3><a href="chats" class="small"><b>Open chats</b></a></div><div class="recent">' +
       (convs.length ? convs.map(function (x) {
         var ps = CD.partnerStats(x.pid);
-        return '<a class="row" href="chats.html?with=' + x.pid + '">' + APP.avatar(x.p, 46) + '<div class="mid"><b>' + E(x.p.name) + (x.c.unread ? ' <span class="unread">' + x.c.unread + '</span>' : '') + '</b><div class="small muted">' + x.p.flag + ' ' + E(x.p.country) + '</div><div class="last">' + (x.last ? (x.last.from === 'me' ? 'You: ' : '') + E(x.last.text) : 'No messages yet') + '</div></div>' +
+        return '<a class="row" href="chats?with=' + x.pid + '">' + APP.avatar(x.p, 46) + '<div class="mid"><b>' + E(x.p.name) + (x.c.unread ? ' <span class="unread">' + x.c.unread + '</span>' : '') + '</b><div class="small muted">' + x.p.flag + ' ' + E(x.p.country) + '</div><div class="last">' + (x.last ? (x.last.from === 'me' ? 'You: ' : '') + E(x.last.text) : 'No messages yet') + '</div></div>' +
           '<div class="end"><span>' + (x.last ? CD.listTime(x.last.ts) : '') + '</span><span class="earn">' + CD.money(ps.earned) + '</span></div></a>';
       }).join('') : '<div class="empty"><h4>No conversations yet</h4>Start chatting with someone below.</div>') + '</div></section></div>' +
 
       /* live foreigners */
-      '<div class="section-title"><h3>Online now <span class="live-green">· <span data-online-count>' + APP.onlineText() + '</span></span></h3><a href="discover.html"><b>See all people</b></a></div>' +
+      '<div class="section-title"><h3>Online now <span class="live-green">· <span data-online-count>' + APP.onlineText() + '</span></span></h3><a href="discover"><b>See all people</b></a></div>' +
             '<div class="live-grid" id="liveGrid">' + liveGrid() + '</div>' +
-      '<a class="more-link" href="discover.html">Browse all people →</a>' +
+      '<a class="more-link" href="discover">Browse all people →</a>' +
 
       /* how it works */
       '<div class="section-title"><h3>How it works</h3></div>' +

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var s = CD.state, u = s.user;
-  document.getElementById('siteFooter').innerHTML = APP.footerHtml().replace('href="dashboard.html"', 'href="index.html"');
+  document.getElementById('siteFooter').innerHTML = APP.footerHtml();
   document.getElementById('heroLogo').innerHTML = APP.LOGO + '<span class="brand-text"><span class="brand-name">ChatDollar<b>.Site</b></span><span class="brand-tag">Get paid to chat</span></span>';
 
   var demo = [['emily', 'Teach me Swahili greetings?'], ['james', 'What do families eat in Kenya?'], ['olivia', 'How do I greet elders in isiZulu?'], ['michael', 'How do start-ups get funded?']];
@@ -63,6 +63,6 @@
     s.onboarded = true;
     CD.save();
     APP.toast('Welcome, ' + u.username + '!', 'success');
-    setTimeout(function () { location.href = 'dashboard.html'; }, 400);
+    setTimeout(function () { location.href = 'dashboard'; }, 400);
   });
 })();
