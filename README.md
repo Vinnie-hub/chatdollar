@@ -19,5 +19,5 @@ Static affiliate website for [MulaEarn](https://lipahub.com). No build step: dep
 
 ## Contact & channel
 - WhatsApp contact: `254729743223` (https://wa.me/254729743223)
-- WhatsApp channel: https://whatsapp.com/channel/0029Vb8wTBiKbYMQ2nPhLO2R
+- WhatsApp channel: https://whatsapp.com/channel/0029VbEGo7Q7IUYMprS0TR0z
 

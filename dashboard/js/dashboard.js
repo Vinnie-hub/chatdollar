@@ -4,7 +4,7 @@
   'use strict';
   var root = document.getElementById('dash'), prev = {};
   var E = APP.esc;
-  var WA_URL = 'https://whatsapp.com/channel/0029Vb8wTBiKbYMQ2nPhLO2R';
+  var WA_URL = 'https://whatsapp.com/channel/0029VbEGo7Q7IUYMprS0TR0z';
 
   var CC = { 'United States': 'US', 'United Kingdom': 'UK', 'France': 'FR', 'Canada': 'CA', 'Germany': 'DE', 'Australia': 'AU', 'Spain': 'ES', 'Italy': 'IT', 'Netherlands': 'NL', 'Japan': 'JP', 'Brazil': 'BR', 'Sweden': 'SE' };
 
